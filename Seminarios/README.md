@@ -38,6 +38,7 @@ Cada aluno, depois da apresentação do seminário, deve atualizar a tabela abai
 | Representation Learning | Vinícius Ferreira Neves | 12/11 | [apresentação](https://github.com/natmourajr/CPE727-2026-03/blob/main/Seminarios/representation-learning/slides.pdf) |
 | GAN | Pedro Henrique Batista Campos, Daniel Cordeiro Marques | 12/11 | [apresentação](https://github.com/natmourajr/CPE727-2026-03/blob/main/Seminarios/gan/slides.pdf) |
 | NLP | Pedro Ivo | 24/11 | [apresentação](https://github.com/natmourajr/CPE727-2026-03/blob/main/Seminarios/processamento-linguagem-natural/slides.pdf) |
+| Visão Computacional | Jomar Júnior de Souza Pereira | 26/11 | [apresentação](https://github.com/natmourajr/CPE727-2026-03/blob/main/Seminarios/visao-computacional/slides.pdf) |
 
 ## Conteúdo recomendado
 

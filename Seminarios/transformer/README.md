@@ -59,8 +59,8 @@ Este caderno do curso CS224N de Stanford (edição 2026) é um tutorial prático
 
 ## Referências principais
 
-| [1] Vaswani, A. et al. (2017). Attention Is All You Need. NeurIPS. Disponível em: https://arxiv.org/abs/1706.03762 |
-| [2] Smola, A. et al. (2026). Dive into Deep Learning. Cambridge University Press. Disponível em: https://d2l.ai/ |
-| [3] Bishop, C. M.; Bishop, H. (2024). Deep Learning: Foundations and Concepts. Springer. Disponível em: https://www.bishopbook.com |
-| [4] Jurafsky, D.; Martin, J. H. Speech and Language Processing. 3rd ed. draft. Disponível em: https://web.stanford.edu/jurafsky/slp3/ |
-| [5] Stanford University (2026). CS224N: Natural Language Processing with Deep Learning. Disponível em: https://web.stanford.edu/class/cs224n/ |
+[1] Vaswani, A. et al. (2017). Attention Is All You Need. NeurIPS. Disponível em: https://arxiv.org/abs/1706.03762
+[2] Smola, A. et al. (2026). Dive into Deep Learning. Cambridge University Press. Disponível em: https://d2l.ai/
+[3] Bishop, C. M.; Bishop, H. (2024). Deep Learning: Foundations and Concepts. Springer. Disponível em: https://www.bishopbook.com
+[4] Jurafsky, D.; Martin, J. H. Speech and Language Processing. 3rd ed. draft. Disponível em: https://web.stanford.edu/jurafsky/slp3/
+[5] Stanford University (2026). CS224N: Natural Language Processing with Deep Learning. Disponível em: https://web.stanford.edu/class/cs224n/

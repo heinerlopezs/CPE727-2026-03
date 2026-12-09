@@ -1,4 +1,4 @@
-# Seminário: Redes Feedforward Profundas (DeepNN)
+# Seminário: Transformer
 
 CPE727 - Aprendizado Profundo, PEE/COPPE/UFRJ
 Camila Bueno, Heiner López, 08/12/2026
